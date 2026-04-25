@@ -1,0 +1,405 @@
+/* ======================
+   ADMIN PANEL
+   Clean & Minimal
+====================== */
+
+/* ===== Stats Cards ===== */
+
+.stats-card {
+    border-radius: 12px;
+    padding: 22px;
+    color: var(--white);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.stats-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.stats-card .stats-icon {
+    font-size: 1.8rem;
+    opacity: 0.85;
+    margin-bottom: 8px;
+}
+
+.stats-card .stats-number {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+    line-height: 1.2;
+}
+
+.stats-card .stats-label {
+    font-size: 0.8rem;
+    opacity: 0.85;
+    font-weight: 400;
+}
+
+.bg-gradient-red {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.bg-gradient-green {
+    background: linear-gradient(135deg, #27ae60, #219a52);
+}
+
+.bg-gradient-blue {
+    background: linear-gradient(135deg, #2980b9, #2471a3);
+}
+
+.bg-gradient-orange {
+    background: linear-gradient(135deg, #e67e22, #d35400);
+}
+
+/* ===== Admin Cards ===== */
+
+.admin-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    background: var(--white);
+    overflow: hidden;
+}
+
+.admin-card .card-header {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 14px 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: none;
+}
+
+.admin-card .card-header i {
+    margin-right: 8px;
+    opacity: 0.8;
+}
+
+.admin-card .card-body {
+    padding: 20px;
+}
+
+/* ===== Admin Tables ===== */
+
+.admin-table {
+    margin-bottom: 0;
+}
+
+.admin-table thead {
+    background-color: var(--dark);
+}
+
+.admin-table thead th {
+    color: var(--white);
+    font-weight: 500;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 11px 14px;
+    border: none;
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 11px 14px;
+    font-size: 0.85rem;
+    vertical-align: middle;
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.admin-table tbody tr {
+    transition: var(--transition);
+}
+
+.admin-table tbody tr:hover {
+    background-color: #fafafa;
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== Action Buttons ===== */
+
+.btn-action {
+    padding: 5px 9px;
+    font-size: 0.75rem;
+    border-radius: 6px;
+    margin: 1px;
+    transition: var(--transition);
+    border: none;
+}
+
+.btn-action:hover {
+    transform: translateY(-1px);
+}
+
+.btn-edit {
+    background-color: #eaf2fa;
+    color: #2980b9;
+}
+
+.btn-edit:hover {
+    background-color: #2980b9;
+    color: var(--white);
+}
+
+.btn-toggle {
+    background-color: #fef5e7;
+    color: #e67e22;
+}
+
+.btn-toggle:hover {
+    background-color: #e67e22;
+    color: var(--white);
+}
+
+.btn-delete {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+.btn-delete:hover {
+    background-color: #e74c3c;
+    color: var(--white);
+}
+
+.btn-cancel {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+.btn-cancel:hover {
+    background-color: #e74c3c;
+    color: var(--white);
+}
+
+/* ===== Status Badges ===== */
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.status-active {
+    background-color: #eafaf1;
+    color: #27ae60;
+}
+
+.status-inactive {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+.status-confirmed {
+    background-color: #eafaf1;
+    color: #27ae60;
+}
+
+.status-pending {
+    background-color: #fef5e7;
+    color: #e67e22;
+}
+
+.status-cancelled {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+.status-blocked {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+/* ===== Poster Thumbnail ===== */
+
+.poster-thumb {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.poster-placeholder {
+    width: 45px;
+    height: 60px;
+    background-color: var(--light);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bdc3c7;
+}
+
+/* ===== Admin Forms ===== */
+
+.admin-form .form-label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.admin-form .form-control,
+.admin-form .form-select {
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 13px;
+    font-size: 0.85rem;
+}
+
+.admin-form .form-control:focus,
+.admin-form .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.admin-form textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== Seat Management ===== */
+
+.seat-category-card {
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--white);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.seat-category-card:hover {
+    transform: translateY(-3px);
+}
+
+.seat-category-card .category-icon {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+.seat-category-card .category-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.seat-category-card .category-info {
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+.seat-preview {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.seat-preview-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px 6px 2px 2px;
+    margin: 2px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.seat-normal {
+    background-color: #27ae60;
+}
+
+.seat-premium {
+    background-color: #2980b9;
+}
+
+.seat-vip {
+    background-color: #e67e22;
+}
+
+/* ===== Empty State ===== */
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* ===== Profile Page ===== */
+
+.profile-section {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    background: var(--white);
+    overflow: hidden;
+}
+
+.profile-section .section-header {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 14px 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.profile-section .section-header i {
+    margin-right: 8px;
+    opacity: 0.8;
+}
+
+.profile-section .section-body {
+    padding: 20px;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 768px) {
+    .stats-card {
+        padding: 18px;
+    }
+
+    .stats-card .stats-number {
+        font-size: 1.3rem;
+    }
+
+    .admin-table {
+        font-size: 0.8rem;
+    }
+
+    .admin-table th,
+    .admin-table td {
+        padding: 8px 10px;
+    }
+}
